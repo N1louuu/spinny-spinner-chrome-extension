@@ -1,0 +1,22 @@
+{
+  "name": "Spinner Pro+",
+  "description": "adding just a little bit of fun to every website!",
+  "version": "1.0",
+  "manifest_version": 3,
+  "permissions": ["activeTab", "scripting", "storage"],
+  "background": {
+    "service_worker": "service-worker.js"
+  },
+  "content_scripts": [
+    {
+      "matches": [
+        "<all_urls>"
+      ],
+      "js": ["autospin.js"]
+    }
+  ],
+  "action": {
+    "default_popup": "spinner.html",
+    "default_icon": "spinny.png"
+  }
+}

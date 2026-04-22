@@ -1,0 +1,29 @@
+{
+    "name": "Wobble",
+    "description": "its like those edits",
+    "version": "1.0",
+    "manifest_version": 3,
+    "permissions": ["activeTab", "scripting", "storage"],
+    "background": {
+      "service_worker": "service-worker.js"
+    },
+    "content_scripts": [
+      {
+        "matches": [
+          "<all_urls>"
+        ],
+        "js": ["autorun.js"]
+      }
+    ],
+    "action": {
+      "default_popup": "wobble.html",
+      "default_icon": "wobble.png"
+    },
+    "icons": {
+        "16": "wobble.png",
+        "32": "wobble.png",
+        "48": "wobble.png",
+        "128": "wobble.png"
+      }
+  }
+  

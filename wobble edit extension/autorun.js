@@ -20,17 +20,29 @@ function wobble() {
     styleStr = `@keyframes wobble {
         0%   { transform: rotate(0deg) translateX(0); }
 
-        10%  { transform: rotate(-12deg) translateX(-8px); }
-        20%  { transform: rotate(10deg) translateX(7px); }
-        30%  { transform: rotate(-9deg) translateX(-6px); }
-        40%  { transform: rotate(7deg) translateX(5px); }
-        50%  { transform: rotate(-6deg) translateX(-4px); }
+        6,25%  { transform: rotate(-12deg) translateX(-8px); }
+        12.5%  { transform: rotate(10deg) translateX(7px); }
+        18.75%  { transform: rotate(-9deg) translateX(-6px); }
+        25%  { transform: rotate(7deg) translateX(5px); }
+        31.25%  { transform: rotate(-6deg) translateX(-4px); }
       
-        60%  { transform: rotate(4deg) translateX(3px); }
-        70%  { transform: rotate(-3deg) translateX(-2px); }
-        80%  { transform: rotate(2deg) translateX(1px); }
-        90%  { transform: rotate(-1deg) translateX(-0.5px); }
+        37.5%  { transform: rotate(4deg) translateX(3px); }
+        43.75%  { transform: rotate(-3deg) translateX(-2px); }
+
+        50%  { transform: rotate(4deg) translateX(3px); }
+        56.25%  { transform: rotate(-3deg) translateX(-2px); }
+
+        62.5%  { transform: rotate(2deg) translateX(1px); }
+        68.75%  { transform: rotate(-1deg) translateX(-0.5px); }
+
+        75%  { transform: rotate(1deg) translateX(0.5px); }
+
+        81.25%  { transform: rotate(-1deg) translateX(-0.5px); }
       
+        87.5%  { transform: rotate(0.1deg) translateX(0.2px); }
+
+        93.75%  { transform: rotate(-0.1deg) translateX(-0.2px); }
+
         100% { transform: rotate(0deg) translateX(0); }
       }
       `
@@ -40,7 +52,7 @@ function wobble() {
     for (let i = 0; i < all_targets.length; i++) {
         var random_target = all_targets[i]
         styleStr += `${random_target} {
-        animation: wobble ${getRndInteger(1, 14)*0.1}s ease-in-out;
+        animation: wobble ${getRndInteger(1, 18)*0.1}s ease-in-out;
         }
         `   
     }
